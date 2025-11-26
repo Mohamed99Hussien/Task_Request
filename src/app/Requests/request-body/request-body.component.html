@@ -1,0 +1,25 @@
+<form [formGroup]="requestForm" class="body-card p-4 mb-3" dir="rtl">
+  <div class="row">
+    <div class="mb-3">
+      <label for="nameInput" class="form-label">الاسم</label>
+      <input
+        type="text"
+        id="nameInput"
+        class="form-control"
+        formControlName="name"
+        [readonly]="isReadonly"
+      />
+    </div>
+
+    <div class="mb-3">
+      <label for="descriptionInput" class="form-label">الوصف</label>
+      <textarea
+        id="descriptionInput"
+        class="form-control"
+        rows="3"
+        formControlName="description"
+        [readonly]="isReadonly"
+      ></textarea>
+    </div>
+  </div>
+</form>

@@ -1,0 +1,27 @@
+<!-- 
+<div class="action-card p-4 mb-3">
+  <div class="d-flex justify-content-end gap-2">
+    <button *ngFor="let btn of buttons" appButton class="btn" (click)="onButtonClick(btn)">
+      {{ btn }}
+    </button>
+  </div>
+</div> -->
+<div class="action-card p-4 mb-3">
+  <div class="d-flex justify-content-end gap-2">
+    <div *ngIf="!isEditMode">
+      <button *ngFor="let btn of normalButtons" appButton class="btn" (click)="onButtonClick(btn)">
+        {{ btn }}
+      </button>
+      
+      <button *ngIf="showEditButton" appButton class="btn" (click)="onEditClick()">
+        تعديل
+      </button>
+    </div>
+
+    <div *ngIf="isEditMode">
+      <button *ngFor="let btn of editButtons" appButton class="btn" (click)="onEditAction(btn)">
+        {{ btn }}
+      </button>
+    </div>
+  </div>
+</div>

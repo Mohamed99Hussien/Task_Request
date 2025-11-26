@@ -1,0 +1,34 @@
+
+
+<div class="container mt-3" dir="rtl">
+  <h4 class="mb-3 text-center">سجل الطلبات</h4>
+
+  <table class="table table-bordered text-center">
+    <thead class="table-light">
+      <tr>
+        <th>الاسم</th>
+        <th>الوصف</th>
+        <th>تاريخ الإنشاء</th>
+        <th>الإجراء</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr
+        *ngFor="let request of requests"
+        (click)="openRequestDetails(request)"
+        style="cursor: pointer;"
+      >
+        <td class="text-primary text-decoration-underline">
+          {{ request.name }}
+        </td>
+        <td>{{ request.description }}</td>
+        <td>{{ request.createdDate }}</td>
+        <td>{{ request.action }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p *ngIf="requests.length === 0" class="text-center text-muted mt-3">
+    لا توجد طلبات حتى الآن
+  </p>
+</div>

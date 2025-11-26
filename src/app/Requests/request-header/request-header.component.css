@@ -1,0 +1,22 @@
+.header-card {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  line-height: 1.8;
+}
+
+p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+strong {
+  color: #000;
+  font-weight: 600;
+  margin-left: 6px;
+}
+
+.row {
+  row-gap: 1rem;
+}
